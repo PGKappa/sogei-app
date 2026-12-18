@@ -23,6 +23,7 @@ class Kernel extends HttpKernel
         \Illuminate\Foundation\Http\Middleware\ConvertEmptyStringsToNull::class,
         \App\Http\Middleware\ApplyConfiguredRtp::class,
         \App\Http\Middleware\FixViewerGameDuration::class,
+        \App\Http\Middleware\FixViewerPreviousChannel::class,
     ];
 
     /**

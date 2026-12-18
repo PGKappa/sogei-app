@@ -18,14 +18,14 @@ services:
     networks:
       - sog_net
     ports:
-      - "8083:80"
+      - "8181:80"
   sog-viewer:
     image: sog-viewer:latest
     container_name: sog-viewer
     networks:
       - sog_net
     ports:
-      - "8093:80"
+      - "8191:80"
 
 networks:
   sog_net:
